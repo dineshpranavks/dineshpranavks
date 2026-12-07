@@ -21,7 +21,7 @@
 <a href="https://leetcode.com/DINESH_PRANAV/">
   <img src="https://img.shields.io/badge/LEETCODE-PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
 </a>
-<a href="https://YOUR_PORTFOLIO_URL">
+<a href="https://dineshpranavks.github.io/personal-portfolio/">
   <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-6C47FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:dineshpranav.ks@gmail.com">
